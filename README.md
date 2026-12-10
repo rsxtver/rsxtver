@@ -45,7 +45,7 @@ An online education platform for learners in Kazakhstan.
 </td>
 <td width="50%" valign="top">
 
-### 👩‍🏫 [UstazOn](https://ustaz.daralearn.kz/app/)
+### 👩‍🏫 [DaraUstaz](https://ustaz.daralearn.kz/app/)
 **EdTech · for teachers**
 A platform for teachers, part of the DaraLearn ecosystem.
 
